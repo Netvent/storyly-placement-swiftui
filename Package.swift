@@ -45,15 +45,15 @@ let package = Package(
     ],
     dependencies: [
         // The Placement SDK. Consumers get it through this package, so they only add one URL.
-        .package(url: "https://github.com/Netvent/storyly-placement-ios", exact: "1.19.1")
+        .package(url: "https://github.com/Netvent/storyly-placement-ios", exact: "1.19.2")
     ],
     targets: [
         // Binary target (the actual xcframework). url and checksum are rewritten by the
         // `placement_swiftui_release` fastlane lane in storyly-placement-swiftui-sdk.
         .binaryTarget(
             name: "StorylyPlacementSwiftUI",
-            url: "https://prod-storyly-media.s3-eu-west-1.amazonaws.com/storyly-sdk/ios/placement-swiftui/1.19.1/StorylyPlacementSwiftUI.zip",
-            checksum: "dfd9c808b3980994bff383c58aae5b149ff19785a5f40bf33e090354e6523df4"
+            url: "https://prod-storyly-media.s3-eu-west-1.amazonaws.com/storyly-sdk/ios/placement-swiftui/1.19.2/StorylyPlacementSwiftUI.zip",
+            checksum: "22658eb7a0f4635589f574b849ac13874042ec6ff8b087d7f87bc5ae2d47412e"
         ),
 
         // A binary target carries no dependency edges of its own, so this thin target is what links
